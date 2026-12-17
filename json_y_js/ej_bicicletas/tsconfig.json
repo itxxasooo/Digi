@@ -1,0 +1,47 @@
+{
+  "Id":"EST-01",
+  "Nombre": "ESTACION-01",
+  "Estado": "operativa",
+  "Reserva_previa": true,
+  "ultima_actualizacion": "2026-01-12",
+  "ubicacion":{
+    "direccion":"donostia",
+    "ciudad": "gipuzkoa",
+    "zona": "altza"
+  },
+  "tarifas": {
+    "modena": "EUR",
+    "precio-desbloqueo": 0.05
+  },
+  "Bicicletas": [
+    {
+      "bicicleta": "bici-001",
+      "estado": "disponible",
+      "bateria_pct": 23,
+      "precio_minuto": 0.10,
+      "codigo": "BC001",
+      "modelo": "bike",
+      "tipo": "urbana"
+    }
+    ,
+    {
+      "bicicleta": "bici-002",
+      "estado": "en_uso",
+      "bateria_pct": 80,
+      "precio_minuto": 0.15,
+      "codigo": "BC002",
+      "modelo": "bike2",
+      "tipo": "deportiva"
+    }
+    ,
+    {
+      "bicicleta": "bici-003",
+      "estado": "mantenimiento",
+      "bateria_pct": 68,
+      "precio_minuto": 0.29,
+      "codigo": "BC003",
+      "modelo": "bike3",
+      "tipo": "cargo"
+    }
+  ]
+}
