@@ -36,14 +36,16 @@ console.log(tsconfig.Bicicletas[3].tipo);
 //     Muestra el estado de la cuarta bicicleta.
 console.log(tsconfig.Bicicletas[3].estado);
 //     Muestra el porcentaje de batería de la primera bicicleta.
-console.log(tsconfig.);
+console.log(tsconfig.Bicicletas[1].bateria_pct);
 //     Muestra el precio por minuto de la segunda bicicleta.
-console.log(tsconfig.);
+console.log(tsconfig.Bicicletas[2].precio_minuto);
 //     Muestra el código y el modelo de la última bicicleta, cada uno en un console.log diferente.
-console.log(tsconfig.);
+console.log(tsconfig.Bicicletas[3].codigo);
+console.log(tsconfig.Bicicletas[3].modelo);
 //     Muestra la batería de la bicicleta que está en mantenimiento.
-console.log(tsconfig.);
+console.log(tsconfig.Bicicletas[3].bateria_pct);
 //     Muestra el precio por minuto de la bicicleta de tipo "cargo".
+console.log(tsconfig.Bicicleta[3].precio_minuto);
 
 
 //Retos
